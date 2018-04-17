@@ -1,6 +1,6 @@
-# HOW TO: Compile iond staking daemon from source. 
+# Compile iond staking daemon from source. 
 
-## Follow this guide to install the iond daemon wallet on Ubuntu 14.xx, 16.xx, and 17.xx. 
+### Follow this guide to install the iond daemon wallet on Ubuntu 14.xx, 16.xx, and 17.xx. 
  
 Open a Terminal session on your system, the Terminal shortcut on a VPS, or use a SSH client such as PuTTY to connect to your VPS. If your system has less than 2GB RAM it is recommended to create a swap file. If your system has more than 2GB RAM you may skip the swap file creation step. 
  
