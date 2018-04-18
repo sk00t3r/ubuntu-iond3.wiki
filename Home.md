@@ -1,6 +1,6 @@
 # Welcome To The ION Daemon Compiling Wiki!
 
-This wiki is to help you get the iond service installed on a linux commputer. 
+This wiki is to help you get the iond service installed on a linux computer. 
 
 For the main ionomy wiki articles please visit: http://ionomy.wiki
 
