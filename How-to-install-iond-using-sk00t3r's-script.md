@@ -21,7 +21,13 @@ My code is completely open, but piping to python/bash can be dangerous. Please r
 ### Not all VPS hosting companines include the standard repositories. This step is only required if are getting the following errors:
 
 > E: Unable to locate package python-minimal<br> 
-> E: Unable to locate package python-tk 
+> E: Unable to locate package python-tk
+
+``sudo add-apt-repository main``
+``sudo add-apt-repository universe``
+``sudo add-apt-repository restricted``
+``sudo add-apt-repository multiverse``
+``sudo apt update`` 
 
 ### To install iond run the following command:
 
