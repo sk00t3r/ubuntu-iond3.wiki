@@ -12,7 +12,7 @@ Open a Terminal session on your system, the Terminal shortcut on a VPS, or use a
 ``swapon -s  echo "/swapfile none swap sw 0 0" >> /etc/fstab`` 
  
 ### Install required dependencies: 
-``apt-get install software-properties-common build-essential autotools-dev -y``<br>  
+``apt-get install software-properties-common build-essential autotools-dev -y``  
 ``apt-get install autoconf pkg-config libssl-dev libevent-dev -y``<br>
 ``apt-get install libboost-all-dev libzmq3-dev libtool automake git -y``<br>
  
