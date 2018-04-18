@@ -6,7 +6,7 @@ For the main ionomy wiki articles please visit: http://ionomy.wiki
 
 The goal of ionomy.com is to make it easy for any user to discover digital currency. New users learn how our digital currency, called ION, works by using it on an intuitively designed platform. Mobile and desktop platforms make ION accessible to nearly all users.
 
-The ionomy.com website is a full featured financial platform that’s easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coin. Users can deposit ION into staking wallets to get even more ION at fixed rates of return, paid daily. 
+The ionomy.com website is a full featured platform that is easy to use. Web-based wallets for both ION and Bitcoin (BTC) make it a snap for users to store, send, and receive coins. Users can deposit ION into staking wallets to get even more ION at fixed rates of return, paid daily. 
 
 As with any Cryptocurrency, individuals can also store and stake their ION on local private wallets outside the platform on any major operating system. Intermediate and advanced users with 20,000 ION can host “Masternodes”. These Masternodes help secure the network and are rewarded with ION for that work. See the ION Technical White Paper for details. 
 
