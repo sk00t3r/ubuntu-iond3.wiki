@@ -23,10 +23,10 @@ My code is completely open, but piping to python/bash can be dangerous. Please r
 > E: Unable to locate package python-minimal<br> 
 > E: Unable to locate package python-tk
 
-``sudo add-apt-repository main``
-``sudo add-apt-repository universe``
-``sudo add-apt-repository restricted``
-``sudo add-apt-repository multiverse``
+``sudo add-apt-repository main``<br>
+``sudo add-apt-repository universe``<br>
+``sudo add-apt-repository restricted``<br>
+``sudo add-apt-repository multiverse``<br>
 ``sudo apt update`` 
 
 ### To install iond run the following command:
