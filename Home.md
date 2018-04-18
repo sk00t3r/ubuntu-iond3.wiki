@@ -1,4 +1,4 @@
-# Welcome to the ION Daemon compiling Wiki!
+# Welcome To The ION Daemon Compiling Wiki!
 
 This wiki is to help you get the iond service installed on a linux commputer. 
 
