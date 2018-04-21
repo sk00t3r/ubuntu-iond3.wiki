@@ -4,11 +4,17 @@
 
 This is for installing a **NEW** instance of the iond daemon. This script does not create backups of any previous versions of wallet data. Do not use this to upgrade from ion 2.0 wallets on the same system.
 
-This script installs the iond daemon with the default xion minting settings. If you would like to change this you can edit the ioncoin.conf when the time comes.
+This script will ask if you want to install the iond daemon with the default xion minting settings (xion minting enabled at 10%). If you do not want to mint xion then select "N" when asked about the config file. If you would like something other than the default, or disabled you can edit the ioncoin.conf manually.
+
+``nano ~/.ioncoin/ioncoin.conf``
+
+Ctrl + X will ask to save changes. Press Y then Enter to write changes to the file and exit the editor.
 
 ``enablezeromint=N`` where 0=False and 1=True
 
 ``zeromintpercentage=N`` where "N" can not be less than 10
+
+
 
 ### Important note:
 
